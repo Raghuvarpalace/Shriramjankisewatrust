@@ -30,7 +30,7 @@ export const defaultSettings: Settings = {
   checkinQr: '',
   roomServiceQr: '',
   logoUrl: '/images/trust-logo.png',
-  heroImage: '/images/hero-ram-mandir-ai.png',
+  heroImage: '/images/hero-ram-mandir-ai.jpg',
   heroCardImage: '/images/hero-ram-mandir.jpg',
   storyImage: '/images/hero-ram-mandir.jpg',
   showLogo: true,
