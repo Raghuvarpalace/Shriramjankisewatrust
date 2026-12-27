@@ -168,7 +168,7 @@ export function Home() {
               <Sparkles className="h-4 w-4" /> Yatri Niwas · Ramghat, {settings.location}
             </div>
             <h1 className="mt-6 font-serif text-4xl font-black leading-tight sm:text-5xl md:text-6xl">
-              यात्रियों के ठहरने की <span className="text-[#f5d891]">उत्तम व्यवस्था</span>
+              अयोध्या धाम में यात्रियों के ठहरने की <span className="text-[#f5d891]">उत्तम व्यवस्था</span>
             </h1>
             <p className="mt-3 font-serif text-xl text-[#f5d891]/90 sm:text-2xl">श्री राम जानकी सेवा ट्रस्ट · Shri Ram Janki Seva Trust</p>
             <p className="mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
@@ -388,6 +388,10 @@ export function Home() {
             <p className="mt-1 text-sm text-white/55">Mobile: {settings.phone}, {settings.secondaryPhone}{settings.helpline ? ` • Helpline: ${settings.helpline}` : ''}</p>
             <p className="mt-2 text-xs text-white/35">© {new Date().getFullYear()} {settings.trustName}. All rights reserved.</p>
             <nav aria-label="Policies" className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-white/60">
+              <a href="/yatri-niwas-ramghat-ayodhya" className="underline-offset-2 hover:underline">Yatri Niwas Ayodhya</a>
+              <a href="/bhagwat-katha-ayodhya" className="underline-offset-2 hover:underline">Bhagwat Katha</a>
+              <a href="/yagya-pooja-ayodhya" className="underline-offset-2 hover:underline">Yagya &amp; Pooja</a>
+              <a href="/donate-seva-ayodhya" className="underline-offset-2 hover:underline">Daan / Seva</a>
               <a href="/privacy" className="underline-offset-2 hover:underline">Privacy Policy</a>
               <a href="/terms" className="underline-offset-2 hover:underline">Terms</a>
               <a href="/refund-policy" className="underline-offset-2 hover:underline">Cancellation &amp; Refund</a>
