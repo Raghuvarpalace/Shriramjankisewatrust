@@ -388,6 +388,9 @@ export function Home() {
             <p className="mt-1 text-sm text-white/55">Mobile: {settings.phone}, {settings.secondaryPhone}{settings.helpline ? ` • Helpline: ${settings.helpline}` : ''}</p>
             <p className="mt-2 text-xs text-white/35">© {new Date().getFullYear()} {settings.trustName}. All rights reserved.</p>
             <nav aria-label="Policies" className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-white/60">
+              <a href="/about-us" className="underline-offset-2 hover:underline">About Us</a>
+              <a href="/room-booking-ayodhya" className="underline-offset-2 hover:underline">Room Booking</a>
+              <a href="/faq" className="underline-offset-2 hover:underline">FAQ</a>
               <a href="/yatri-niwas-ramghat-ayodhya" className="underline-offset-2 hover:underline">Yatri Niwas Ayodhya</a>
               <a href="/bhagwat-katha-ayodhya" className="underline-offset-2 hover:underline">Bhagwat Katha</a>
               <a href="/yagya-pooja-ayodhya" className="underline-offset-2 hover:underline">Yagya &amp; Pooja</a>
